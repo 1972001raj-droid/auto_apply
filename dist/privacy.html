@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Naukri Application Copilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --accent: #f59e0b; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #0d1117; color: #e6edf3; line-height: 1.7; padding: 40px 20px; }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 2rem; font-weight: 800; color: var(--accent); margin-bottom: 8px; }
+    h2 { font-size: 1.1rem; font-weight: 700; color: #e6edf3; margin: 32px 0 12px; border-bottom: 1px solid #30363d; padding-bottom: 8px; }
+    p, li { font-size: 0.9rem; color: #8b949e; margin-bottom: 8px; }
+    ul { padding-left: 24px; }
+    code { background: #161b22; padding: 2px 6px; border-radius: 4px; font-size: 0.85em; color: var(--accent); }
+    .notice { background: rgba(245,158,11,0.1); border: 1px solid var(--accent); border-radius: 8px; padding: 12px 16px; margin: 16px 0; font-size: 0.85rem; color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.875rem; margin: 12px 0; }
+    th { background: #161b22; color: #e6edf3; padding: 10px 12px; text-align: left; border: 1px solid #30363d; }
+    td { padding: 10px 12px; border: 1px solid #30363d; color: #8b949e; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🛡️ Privacy Policy</h1>
+    <p>Naukri Application Copilot — Last updated: July 2026</p>
+
+    <div class="notice">
+      ⚠️ All data is stored locally on your device. Nothing is sent to external servers by default.
+    </div>
+
+    <h2>Data Storage</h2>
+    <p>All extension data is stored exclusively in your browser's IndexedDB storage on your own device.</p>
+    <ul>
+      <li>Profile data is encrypted with AES-GCM 256-bit encryption before storage</li>
+      <li>Job listings are stored unencrypted (they are public job postings)</li>
+      <li>No data is synced to any server, cloud service, or third party</li>
+    </ul>
+
+    <h2>Encryption</h2>
+    <p>Your profile is protected by AES-GCM encryption with a key derived via PBKDF2 (100,000 iterations, SHA-256). Your passphrase is never stored anywhere and never transmitted.</p>
+    <p><strong>If you forget your passphrase, your encrypted data cannot be recovered.</strong></p>
+
+    <h2>What We Never Do</h2>
+    <ul>
+      <li>Scrape any website including Naukri</li>
+      <li>Store Naukri credentials, session cookies, OTPs, or tokens</li>
+      <li>Auto-fill forms, auto-click, or automate any web actions</li>
+      <li>Inject persistent content scripts into any website</li>
+      <li>Collect analytics, telemetry, or usage statistics</li>
+      <li>Use advertising networks or third-party trackers</li>
+    </ul>
+
+    <h2>Permissions Used</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td><code>storage</code></td><td>Stores extension settings locally</td></tr>
+      <tr><td><code>activeTab</code></td><td>Reads current tab URL/title only on explicit user click</td></tr>
+      <tr><td><code>alarms</code></td><td>Schedules follow-up reminder notifications</td></tr>
+    </table>
+
+    <h2>Optional AI API</h2>
+    <p>If you enable AI-assisted generation (disabled by default):</p>
+    <ul>
+      <li>Only job title, company, required skills, and your primary skills are sent</li>
+      <li>No personal contact information is ever sent</li>
+      <li>You review the exact data before any request</li>
+    </ul>
+
+    <h2>Data Deletion</h2>
+    <p>Go to Profile Vault → Delete All Data to permanently erase everything. Uninstalling the extension removes all stored data automatically.</p>
+  </div>
+</body>
+</html>
